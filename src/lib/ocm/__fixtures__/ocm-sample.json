@@ -1,0 +1,849 @@
+[
+    {
+        "DataProvider": {
+            "WebsiteURL": "http://openchargemap.org",
+            "Comments": null,
+            "DataProviderStatusType": {
+                "IsProviderEnabled": true,
+                "ID": 1,
+                "Title": "Manual Data Entry"
+            },
+            "IsRestrictedEdit": false,
+            "IsOpenDataLicensed": true,
+            "IsApprovedImport": true,
+            "License": "Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0)",
+            "DateLastImported": null,
+            "ID": 1,
+            "Title": "Open Charge Map Contributors"
+        },
+        "OperatorInfo": {
+            "WebsiteURL": "http://www.edp.pt/",
+            "Comments": null,
+            "PhonePrimaryContact": null,
+            "PhoneSecondaryContact": null,
+            "IsPrivateIndividual": false,
+            "AddressInfo": null,
+            "BookingURL": null,
+            "ContactEmail": null,
+            "FaultReportEmail": null,
+            "IsRestrictedEdit": false,
+            "ID": 3276,
+            "Title": "EDP"
+        },
+        "UsageType": {
+            "IsPayAtLocation": false,
+            "IsMembershipRequired": true,
+            "IsAccessKeyRequired": true,
+            "ID": 4,
+            "Title": "Public - Membership Required"
+        },
+        "StatusType": {
+            "IsOperational": true,
+            "IsUserSelectable": true,
+            "ID": 50,
+            "Title": "Operational"
+        },
+        "SubmissionStatus": {
+            "IsLive": true,
+            "ID": 200,
+            "Title": "Submission Published"
+        },
+        "UserComments": null,
+        "PercentageSimilarity": null,
+        "MediaItems": [
+            {
+                "ID": 48259,
+                "ChargePointID": 203244,
+                "ItemURL": "https://s3-ap-southeast-2.amazonaws.com/openchargemap/images/ES/OCM203244/OCM-203244.orig.2025091514302473.jpg",
+                "ItemThumbnailURL": "https://s3-ap-southeast-2.amazonaws.com/openchargemap/images/ES/OCM203244/OCM-203244.thmb.2025091514302473.jpg",
+                "Comment": "",
+                "IsEnabled": true,
+                "IsVideo": false,
+                "IsFeaturedItem": false,
+                "IsExternalResource": false,
+                "MetadataValue": null,
+                "User": {
+                    "ID": 40036,
+                    "IdentityProvider": null,
+                    "Identifier": null,
+                    "CurrentSessionToken": null,
+                    "Username": "lm-ocm",
+                    "Profile": null,
+                    "Location": null,
+                    "WebsiteURL": null,
+                    "ReputationPoints": 68152,
+                    "Permissions": null,
+                    "PermissionsRequested": null,
+                    "DateCreated": null,
+                    "DateLastLogin": null,
+                    "IsProfilePublic": null,
+                    "IsEmergencyChargingProvider": null,
+                    "IsPublicChargingProvider": null,
+                    "Latitude": null,
+                    "Longitude": null,
+                    "EmailAddress": null,
+                    "EmailHash": null,
+                    "ProfileImageURL": "https://www.gravatar.com/avatar/49ca0e06cd559a7051f3059536a42218?s=80&d=robohash",
+                    "IsCurrentSessionTokenValid": null,
+                    "APIKey": null,
+                    "SyncedSettings": null
+                },
+                "DateCreated": "2025-09-15T14:30:00Z"
+            }
+        ],
+        "IsRecentlyVerified": false,
+        "DateLastVerified": "2025-09-15T14:30:00Z",
+        "ID": 203244,
+        "UUID": "E7CC97C2-BB8D-42CE-969B-6B8FB0F2EBC5",
+        "ParentChargePointID": null,
+        "DataProviderID": 1,
+        "DataProvidersReference": null,
+        "OperatorID": 3276,
+        "OperatorsReference": null,
+        "UsageTypeID": 4,
+        "UsageCost": "0,42\u20ac/kWh (0,05\u20ac/min parked without charging)",
+        "AddressInfo": {
+            "ID": 203611,
+            "Title": "7 Avenida de El Llano",
+            "AddressLine1": "7 Avenida de El Llano",
+            "AddressLine2": null,
+            "Town": "Gij\u00f3n/Xix\u00f3n",
+            "StateOrProvince": "Principality of Asturias",
+            "Postcode": "33209",
+            "CountryID": 210,
+            "Country": {
+                "ISOCode": "ES",
+                "ContinentCode": "EU",
+                "ID": 210,
+                "Title": "Spain"
+            },
+            "Latitude": 43.534401684014256,
+            "Longitude": -5.660310020077759,
+            "ContactTelephone1": null,
+            "ContactTelephone2": null,
+            "ContactEmail": null,
+            "AccessComments": null,
+            "RelatedURL": null,
+            "Distance": 0.25296332633502455,
+            "DistanceUnit": 1
+        },
+        "Connections": [
+            {
+                "ID": 339673,
+                "ConnectionTypeID": 25,
+                "ConnectionType": {
+                    "FormalName": "IEC 62196-2 Type 2",
+                    "IsDiscontinued": false,
+                    "IsObsolete": false,
+                    "ID": 25,
+                    "Title": "Type 2 (Socket Only)"
+                },
+                "Reference": null,
+                "StatusTypeID": 50,
+                "StatusType": {
+                    "IsOperational": true,
+                    "IsUserSelectable": true,
+                    "ID": 50,
+                    "Title": "Operational"
+                },
+                "LevelID": 2,
+                "Level": {
+                    "Comments": "Over 2 kW, usually non-domestic socket type",
+                    "IsFastChargeCapable": false,
+                    "ID": 2,
+                    "Title": "Level 2 : Medium (Over 2kW)"
+                },
+                "Amps": null,
+                "Voltage": null,
+                "PowerKW": 7.4,
+                "CurrentTypeID": 10,
+                "CurrentType": {
+                    "Description": "Alternating Current - Single Phase",
+                    "ID": 10,
+                    "Title": "AC (Single-Phase)"
+                },
+                "Quantity": 1,
+                "Comments": null
+            }
+        ],
+        "NumberOfPoints": 1,
+        "GeneralComments": null,
+        "DatePlanned": null,
+        "DateLastConfirmed": null,
+        "StatusTypeID": 50,
+        "DateLastStatusUpdate": "2025-09-15T14:30:00Z",
+        "MetadataValues": null,
+        "DataQualityLevel": 1,
+        "DateCreated": "2022-09-15T11:55:00Z",
+        "SubmissionStatusTypeID": 200
+    },
+    {
+        "DataProvider": {
+            "WebsiteURL": "http://openchargemap.org",
+            "Comments": null,
+            "DataProviderStatusType": {
+                "IsProviderEnabled": true,
+                "ID": 1,
+                "Title": "Manual Data Entry"
+            },
+            "IsRestrictedEdit": false,
+            "IsOpenDataLicensed": true,
+            "IsApprovedImport": true,
+            "License": "Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0)",
+            "DateLastImported": null,
+            "ID": 1,
+            "Title": "Open Charge Map Contributors"
+        },
+        "OperatorInfo": {
+            "WebsiteURL": "http://www.edp.pt/",
+            "Comments": null,
+            "PhonePrimaryContact": null,
+            "PhoneSecondaryContact": null,
+            "IsPrivateIndividual": false,
+            "AddressInfo": null,
+            "BookingURL": null,
+            "ContactEmail": null,
+            "FaultReportEmail": null,
+            "IsRestrictedEdit": false,
+            "ID": 3276,
+            "Title": "EDP"
+        },
+        "UsageType": {
+            "IsPayAtLocation": false,
+            "IsMembershipRequired": true,
+            "IsAccessKeyRequired": true,
+            "ID": 4,
+            "Title": "Public - Membership Required"
+        },
+        "StatusType": {
+            "IsOperational": true,
+            "IsUserSelectable": true,
+            "ID": 50,
+            "Title": "Operational"
+        },
+        "SubmissionStatus": {
+            "IsLive": true,
+            "ID": 200,
+            "Title": "Submission Published"
+        },
+        "UserComments": null,
+        "PercentageSimilarity": null,
+        "MediaItems": [
+            {
+                "ID": 48260,
+                "ChargePointID": 203245,
+                "ItemURL": "https://s3-ap-southeast-2.amazonaws.com/openchargemap/images/ES/OCM203245/OCM-203245.orig.2025091514314845.jpg",
+                "ItemThumbnailURL": "https://s3-ap-southeast-2.amazonaws.com/openchargemap/images/ES/OCM203245/OCM-203245.thmb.2025091514314845.jpg",
+                "Comment": "",
+                "IsEnabled": true,
+                "IsVideo": false,
+                "IsFeaturedItem": false,
+                "IsExternalResource": false,
+                "MetadataValue": null,
+                "User": {
+                    "ID": 40036,
+                    "IdentityProvider": null,
+                    "Identifier": null,
+                    "CurrentSessionToken": null,
+                    "Username": "lm-ocm",
+                    "Profile": null,
+                    "Location": null,
+                    "WebsiteURL": null,
+                    "ReputationPoints": 68152,
+                    "Permissions": null,
+                    "PermissionsRequested": null,
+                    "DateCreated": null,
+                    "DateLastLogin": null,
+                    "IsProfilePublic": null,
+                    "IsEmergencyChargingProvider": null,
+                    "IsPublicChargingProvider": null,
+                    "Latitude": null,
+                    "Longitude": null,
+                    "EmailAddress": null,
+                    "EmailHash": null,
+                    "ProfileImageURL": "https://www.gravatar.com/avatar/49ca0e06cd559a7051f3059536a42218?s=80&d=robohash",
+                    "IsCurrentSessionTokenValid": null,
+                    "APIKey": null,
+                    "SyncedSettings": null
+                },
+                "DateCreated": "2025-09-15T14:32:00Z"
+            }
+        ],
+        "IsRecentlyVerified": false,
+        "DateLastVerified": "2025-09-15T14:32:00Z",
+        "ID": 203245,
+        "UUID": "A7633AE3-5B76-4688-B663-75E453DEEA2F",
+        "ParentChargePointID": null,
+        "DataProviderID": 1,
+        "DataProvidersReference": null,
+        "OperatorID": 3276,
+        "OperatorsReference": null,
+        "UsageTypeID": 4,
+        "UsageCost": "0,42\u20ac/kWh (0,05\u20ac/min parked without charging)",
+        "AddressInfo": {
+            "ID": 203612,
+            "Title": "Calle La Argandona",
+            "AddressLine1": "Calle La Argandona",
+            "AddressLine2": null,
+            "Town": "Gij\u00f3n/Xix\u00f3n",
+            "StateOrProvince": "Principality of Asturias",
+            "Postcode": "33205",
+            "CountryID": 210,
+            "Country": {
+                "ISOCode": "ES",
+                "ContinentCode": "EU",
+                "ID": 210,
+                "Title": "Spain"
+            },
+            "Latitude": 43.53550270433317,
+            "Longitude": -5.663979379036618,
+            "ContactTelephone1": null,
+            "ContactTelephone2": null,
+            "ContactEmail": null,
+            "AccessComments": null,
+            "RelatedURL": null,
+            "Distance": 0.43444826929530383,
+            "DistanceUnit": 1
+        },
+        "Connections": [
+            {
+                "ID": 339674,
+                "ConnectionTypeID": 25,
+                "ConnectionType": {
+                    "FormalName": "IEC 62196-2 Type 2",
+                    "IsDiscontinued": false,
+                    "IsObsolete": false,
+                    "ID": 25,
+                    "Title": "Type 2 (Socket Only)"
+                },
+                "Reference": null,
+                "StatusTypeID": 50,
+                "StatusType": {
+                    "IsOperational": true,
+                    "IsUserSelectable": true,
+                    "ID": 50,
+                    "Title": "Operational"
+                },
+                "LevelID": 2,
+                "Level": {
+                    "Comments": "Over 2 kW, usually non-domestic socket type",
+                    "IsFastChargeCapable": false,
+                    "ID": 2,
+                    "Title": "Level 2 : Medium (Over 2kW)"
+                },
+                "Amps": null,
+                "Voltage": null,
+                "PowerKW": 7.4,
+                "CurrentTypeID": 10,
+                "CurrentType": {
+                    "Description": "Alternating Current - Single Phase",
+                    "ID": 10,
+                    "Title": "AC (Single-Phase)"
+                },
+                "Quantity": 1,
+                "Comments": null
+            }
+        ],
+        "NumberOfPoints": 1,
+        "GeneralComments": null,
+        "DatePlanned": null,
+        "DateLastConfirmed": null,
+        "StatusTypeID": 50,
+        "DateLastStatusUpdate": "2025-09-15T14:32:00Z",
+        "MetadataValues": null,
+        "DataQualityLevel": 1,
+        "DateCreated": "2022-09-15T11:56:00Z",
+        "SubmissionStatusTypeID": 200
+    },
+    {
+        "DataProvider": {
+            "WebsiteURL": "http://openchargemap.org",
+            "Comments": null,
+            "DataProviderStatusType": {
+                "IsProviderEnabled": true,
+                "ID": 1,
+                "Title": "Manual Data Entry"
+            },
+            "IsRestrictedEdit": false,
+            "IsOpenDataLicensed": true,
+            "IsApprovedImport": true,
+            "License": "Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0)",
+            "DateLastImported": null,
+            "ID": 1,
+            "Title": "Open Charge Map Contributors"
+        },
+        "OperatorInfo": {
+            "WebsiteURL": "http://www.wenea.com/",
+            "Comments": null,
+            "PhonePrimaryContact": null,
+            "PhoneSecondaryContact": null,
+            "IsPrivateIndividual": false,
+            "AddressInfo": null,
+            "BookingURL": null,
+            "ContactEmail": null,
+            "FaultReportEmail": null,
+            "IsRestrictedEdit": false,
+            "ID": 3371,
+            "Title": "Wenea"
+        },
+        "UsageType": {
+            "IsPayAtLocation": false,
+            "IsMembershipRequired": true,
+            "IsAccessKeyRequired": true,
+            "ID": 4,
+            "Title": "Public - Membership Required"
+        },
+        "StatusType": {
+            "IsOperational": true,
+            "IsUserSelectable": true,
+            "ID": 50,
+            "Title": "Operational"
+        },
+        "SubmissionStatus": {
+            "IsLive": true,
+            "ID": 200,
+            "Title": "Submission Published"
+        },
+        "UserComments": null,
+        "PercentageSimilarity": null,
+        "MediaItems": null,
+        "IsRecentlyVerified": false,
+        "DateLastVerified": "2024-07-08T11:29:00Z",
+        "ID": 299208,
+        "UUID": "5C8762A5-502D-4A2D-B263-AE6536FE11FB",
+        "ParentChargePointID": null,
+        "DataProviderID": 1,
+        "DataProvidersReference": null,
+        "OperatorID": 3371,
+        "OperatorsReference": null,
+        "UsageTypeID": 4,
+        "UsageCost": " 0,38\u20ac/kWh AC + parking fee",
+        "AddressInfo": {
+            "ID": 299595,
+            "Title": "Parking Bego\u00f1a Parkia (Wenea)",
+            "AddressLine1": "Plaza de Los Campinos de Bego\u00f1a",
+            "AddressLine2": "Centro",
+            "Town": null,
+            "StateOrProvince": null,
+            "Postcode": "33205",
+            "CountryID": 210,
+            "Country": {
+                "ISOCode": "ES",
+                "ContinentCode": "EU",
+                "ID": 210,
+                "Title": "Spain"
+            },
+            "Latitude": 43.5373888586559,
+            "Longitude": -5.660217086459369,
+            "ContactTelephone1": null,
+            "ContactTelephone2": null,
+            "ContactEmail": null,
+            "AccessComments": null,
+            "RelatedURL": null,
+            "Distance": 0.5813479670545373,
+            "DistanceUnit": 1
+        },
+        "Connections": [
+            {
+                "ID": 549747,
+                "ConnectionTypeID": 25,
+                "ConnectionType": {
+                    "FormalName": "IEC 62196-2 Type 2",
+                    "IsDiscontinued": false,
+                    "IsObsolete": false,
+                    "ID": 25,
+                    "Title": "Type 2 (Socket Only)"
+                },
+                "Reference": null,
+                "StatusTypeID": 50,
+                "StatusType": {
+                    "IsOperational": true,
+                    "IsUserSelectable": true,
+                    "ID": 50,
+                    "Title": "Operational"
+                },
+                "LevelID": 2,
+                "Level": {
+                    "Comments": "Over 2 kW, usually non-domestic socket type",
+                    "IsFastChargeCapable": false,
+                    "ID": 2,
+                    "Title": "Level 2 : Medium (Over 2kW)"
+                },
+                "Amps": null,
+                "Voltage": null,
+                "PowerKW": 22,
+                "CurrentTypeID": 20,
+                "CurrentType": {
+                    "Description": "Alternating Current - Three Phase",
+                    "ID": 20,
+                    "Title": "AC (Three-Phase)"
+                },
+                "Quantity": 12,
+                "Comments": null
+            },
+            {
+                "ID": 559759,
+                "ConnectionTypeID": 33,
+                "ConnectionType": {
+                    "FormalName": "IEC 62196-3 Configuration FF",
+                    "IsDiscontinued": false,
+                    "IsObsolete": false,
+                    "ID": 33,
+                    "Title": "CCS (Type 2)"
+                },
+                "Reference": null,
+                "StatusTypeID": 50,
+                "StatusType": {
+                    "IsOperational": true,
+                    "IsUserSelectable": true,
+                    "ID": 50,
+                    "Title": "Operational"
+                },
+                "LevelID": 3,
+                "Level": {
+                    "Comments": "40KW and Higher",
+                    "IsFastChargeCapable": true,
+                    "ID": 3,
+                    "Title": "Level 3:  High (Over 40kW)"
+                },
+                "Amps": null,
+                "Voltage": null,
+                "PowerKW": 50,
+                "CurrentTypeID": 30,
+                "CurrentType": {
+                    "Description": "Direct Current",
+                    "ID": 30,
+                    "Title": "DC"
+                },
+                "Quantity": 2,
+                "Comments": null
+            }
+        ],
+        "NumberOfPoints": 14,
+        "GeneralComments": null,
+        "DatePlanned": null,
+        "DateLastConfirmed": null,
+        "StatusTypeID": 50,
+        "DateLastStatusUpdate": "2024-07-08T11:29:00Z",
+        "MetadataValues": null,
+        "DataQualityLevel": 1,
+        "DateCreated": "2024-05-20T15:46:00Z",
+        "SubmissionStatusTypeID": 200
+    },
+    {
+        "DataProvider": {
+            "WebsiteURL": "http://openchargemap.org",
+            "Comments": null,
+            "DataProviderStatusType": {
+                "IsProviderEnabled": true,
+                "ID": 1,
+                "Title": "Manual Data Entry"
+            },
+            "IsRestrictedEdit": false,
+            "IsOpenDataLicensed": true,
+            "IsApprovedImport": true,
+            "License": "Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0)",
+            "DateLastImported": null,
+            "ID": 1,
+            "Title": "Open Charge Map Contributors"
+        },
+        "OperatorInfo": {
+            "WebsiteURL": "http://www.endesa.es/",
+            "Comments": null,
+            "PhonePrimaryContact": null,
+            "PhoneSecondaryContact": null,
+            "IsPrivateIndividual": false,
+            "AddressInfo": null,
+            "BookingURL": null,
+            "ContactEmail": null,
+            "FaultReportEmail": null,
+            "IsRestrictedEdit": false,
+            "ID": 207,
+            "Title": "Endesa"
+        },
+        "UsageType": {
+            "IsPayAtLocation": false,
+            "IsMembershipRequired": true,
+            "IsAccessKeyRequired": true,
+            "ID": 4,
+            "Title": "Public - Membership Required"
+        },
+        "StatusType": {
+            "IsOperational": true,
+            "IsUserSelectable": true,
+            "ID": 50,
+            "Title": "Operational"
+        },
+        "SubmissionStatus": {
+            "IsLive": true,
+            "ID": 200,
+            "Title": "Submission Published"
+        },
+        "UserComments": null,
+        "PercentageSimilarity": null,
+        "MediaItems": null,
+        "IsRecentlyVerified": false,
+        "DateLastVerified": "2024-07-08T11:28:00Z",
+        "ID": 203251,
+        "UUID": "B69736A7-B556-4CA4-89D3-8C38C69CA275",
+        "ParentChargePointID": null,
+        "DataProviderID": 1,
+        "DataProvidersReference": null,
+        "OperatorID": 207,
+        "OperatorsReference": null,
+        "UsageTypeID": 4,
+        "UsageCost": "0,39\u20ac/kWh + parking fee",
+        "AddressInfo": {
+            "ID": 203618,
+            "Title": "Parking Plaza Bego\u00f1a (Endesa)",
+            "AddressLine1": "102 Calle Cabrales",
+            "AddressLine2": null,
+            "Town": "Gij\u00f3n/Xix\u00f3n",
+            "StateOrProvince": "Principality of Asturias",
+            "Postcode": "33205",
+            "CountryID": 210,
+            "Country": {
+                "ISOCode": "ES",
+                "ContinentCode": "EU",
+                "ID": 210,
+                "Title": "Spain"
+            },
+            "Latitude": 43.53744378770784,
+            "Longitude": -5.659991345643903,
+            "ContactTelephone1": null,
+            "ContactTelephone2": null,
+            "ContactEmail": null,
+            "AccessComments": null,
+            "RelatedURL": null,
+            "Distance": 0.5898918023352339,
+            "DistanceUnit": 1
+        },
+        "Connections": [
+            {
+                "ID": 339680,
+                "ConnectionTypeID": 25,
+                "ConnectionType": {
+                    "FormalName": "IEC 62196-2 Type 2",
+                    "IsDiscontinued": false,
+                    "IsObsolete": false,
+                    "ID": 25,
+                    "Title": "Type 2 (Socket Only)"
+                },
+                "Reference": null,
+                "StatusTypeID": 50,
+                "StatusType": {
+                    "IsOperational": true,
+                    "IsUserSelectable": true,
+                    "ID": 50,
+                    "Title": "Operational"
+                },
+                "LevelID": 2,
+                "Level": {
+                    "Comments": "Over 2 kW, usually non-domestic socket type",
+                    "IsFastChargeCapable": false,
+                    "ID": 2,
+                    "Title": "Level 2 : Medium (Over 2kW)"
+                },
+                "Amps": null,
+                "Voltage": null,
+                "PowerKW": 7.4,
+                "CurrentTypeID": 10,
+                "CurrentType": {
+                    "Description": "Alternating Current - Single Phase",
+                    "ID": 10,
+                    "Title": "AC (Single-Phase)"
+                },
+                "Quantity": 2,
+                "Comments": null
+            }
+        ],
+        "NumberOfPoints": 2,
+        "GeneralComments": null,
+        "DatePlanned": null,
+        "DateLastConfirmed": null,
+        "StatusTypeID": 50,
+        "DateLastStatusUpdate": "2024-07-08T11:28:00Z",
+        "MetadataValues": null,
+        "DataQualityLevel": 1,
+        "DateCreated": "2022-09-15T14:20:00Z",
+        "SubmissionStatusTypeID": 200
+    },
+    {
+        "DataProvider": {
+            "WebsiteURL": "http://openchargemap.org",
+            "Comments": null,
+            "DataProviderStatusType": {
+                "IsProviderEnabled": true,
+                "ID": 1,
+                "Title": "Manual Data Entry"
+            },
+            "IsRestrictedEdit": false,
+            "IsOpenDataLicensed": true,
+            "IsApprovedImport": true,
+            "License": "Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0)",
+            "DateLastImported": null,
+            "ID": 1,
+            "Title": "Open Charge Map Contributors"
+        },
+        "OperatorInfo": {
+            "WebsiteURL": "http://www.edp.pt/",
+            "Comments": null,
+            "PhonePrimaryContact": null,
+            "PhoneSecondaryContact": null,
+            "IsPrivateIndividual": false,
+            "AddressInfo": null,
+            "BookingURL": null,
+            "ContactEmail": null,
+            "FaultReportEmail": null,
+            "IsRestrictedEdit": false,
+            "ID": 3276,
+            "Title": "EDP"
+        },
+        "UsageType": {
+            "IsPayAtLocation": false,
+            "IsMembershipRequired": true,
+            "IsAccessKeyRequired": true,
+            "ID": 4,
+            "Title": "Public - Membership Required"
+        },
+        "StatusType": {
+            "IsOperational": true,
+            "IsUserSelectable": true,
+            "ID": 50,
+            "Title": "Operational"
+        },
+        "SubmissionStatus": {
+            "IsLive": true,
+            "ID": 200,
+            "Title": "Submission Published"
+        },
+        "UserComments": null,
+        "PercentageSimilarity": null,
+        "MediaItems": [
+            {
+                "ID": 52201,
+                "ChargePointID": 203243,
+                "ItemURL": "https://s3-ap-southeast-2.amazonaws.com/openchargemap/images/ES/OCM203243/OCM-203243.orig.2025112318382418.jpg",
+                "ItemThumbnailURL": "https://s3-ap-southeast-2.amazonaws.com/openchargemap/images/ES/OCM203243/OCM-203243.thmb.2025112318382418.jpg",
+                "Comment": "",
+                "IsEnabled": true,
+                "IsVideo": false,
+                "IsFeaturedItem": false,
+                "IsExternalResource": false,
+                "MetadataValue": null,
+                "User": {
+                    "ID": 40036,
+                    "IdentityProvider": null,
+                    "Identifier": null,
+                    "CurrentSessionToken": null,
+                    "Username": "lm-ocm",
+                    "Profile": null,
+                    "Location": null,
+                    "WebsiteURL": null,
+                    "ReputationPoints": 68152,
+                    "Permissions": null,
+                    "PermissionsRequested": null,
+                    "DateCreated": null,
+                    "DateLastLogin": null,
+                    "IsProfilePublic": null,
+                    "IsEmergencyChargingProvider": null,
+                    "IsPublicChargingProvider": null,
+                    "Latitude": null,
+                    "Longitude": null,
+                    "EmailAddress": null,
+                    "EmailHash": null,
+                    "ProfileImageURL": "https://www.gravatar.com/avatar/49ca0e06cd559a7051f3059536a42218?s=80&d=robohash",
+                    "IsCurrentSessionTokenValid": null,
+                    "APIKey": null,
+                    "SyncedSettings": null
+                },
+                "DateCreated": "2025-11-23T18:38:00Z"
+            }
+        ],
+        "IsRecentlyVerified": false,
+        "DateLastVerified": "2025-11-23T18:38:00Z",
+        "ID": 203243,
+        "UUID": "513F5082-9B74-4617-8099-94123F167905",
+        "ParentChargePointID": null,
+        "DataProviderID": 1,
+        "DataProvidersReference": null,
+        "OperatorID": 3276,
+        "OperatorsReference": null,
+        "UsageTypeID": 4,
+        "UsageCost": "0,42\u20ac/kWh (0,05\u20ac/min parked without charging)",
+        "AddressInfo": {
+            "ID": 203610,
+            "Title": "Calle Juan Alvargonzalez",
+            "AddressLine1": "Calle Juan Alvargonzalez",
+            "AddressLine2": null,
+            "Town": "Gij\u00f3n/Xix\u00f3n",
+            "StateOrProvince": "Principality of Asturias",
+            "Postcode": "33208",
+            "CountryID": 210,
+            "Country": {
+                "ISOCode": "ES",
+                "ContinentCode": "EU",
+                "ID": 210,
+                "Title": "Spain"
+            },
+            "Latitude": 43.530224223505,
+            "Longitude": -5.668318935448497,
+            "ContactTelephone1": null,
+            "ContactTelephone2": null,
+            "ContactEmail": null,
+            "AccessComments": null,
+            "RelatedURL": null,
+            "Distance": 0.6220513844679608,
+            "DistanceUnit": 1
+        },
+        "Connections": [
+            {
+                "ID": 339672,
+                "ConnectionTypeID": 25,
+                "ConnectionType": {
+                    "FormalName": "IEC 62196-2 Type 2",
+                    "IsDiscontinued": false,
+                    "IsObsolete": false,
+                    "ID": 25,
+                    "Title": "Type 2 (Socket Only)"
+                },
+                "Reference": null,
+                "StatusTypeID": 50,
+                "StatusType": {
+                    "IsOperational": true,
+                    "IsUserSelectable": true,
+                    "ID": 50,
+                    "Title": "Operational"
+                },
+                "LevelID": 2,
+                "Level": {
+                    "Comments": "Over 2 kW, usually non-domestic socket type",
+                    "IsFastChargeCapable": false,
+                    "ID": 2,
+                    "Title": "Level 2 : Medium (Over 2kW)"
+                },
+                "Amps": null,
+                "Voltage": null,
+                "PowerKW": 7.4,
+                "CurrentTypeID": 10,
+                "CurrentType": {
+                    "Description": "Alternating Current - Single Phase",
+                    "ID": 10,
+                    "Title": "AC (Single-Phase)"
+                },
+                "Quantity": 1,
+                "Comments": null
+            }
+        ],
+        "NumberOfPoints": 1,
+        "GeneralComments": null,
+        "DatePlanned": null,
+        "DateLastConfirmed": null,
+        "StatusTypeID": 50,
+        "DateLastStatusUpdate": "2025-11-23T18:38:00Z",
+        "MetadataValues": null,
+        "DataQualityLevel": 1,
+        "DateCreated": "2022-09-15T11:55:00Z",
+        "SubmissionStatusTypeID": 200
+    }
+]
